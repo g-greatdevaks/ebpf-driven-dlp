@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 460" width="1400" height="460" role="img" aria-label="Real-model inspection cost per request in microseconds"><style>
+/* Styles for charts and architectural diagrams (Shaping_Mindset palette).
+   Inlined into the deck and written into standalone SVGs under slides/charts/. */
+svg text { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; fill: #0f172a; }
+svg .muted { fill: #64748b; }
+svg .bold { font-weight: 700; }
+svg .val { font-weight: 700; fill: #0f172a; paint-order: stroke; stroke: #ffffff; stroke-width: 5px; stroke-linejoin: round; }
+svg .mono { font-family: 'JetBrains Mono', 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace; }
+svg .grid { stroke: #e2e8f0; stroke-width: 1.5; }
+svg .axis { stroke: #334155; stroke-width: 2; }
+svg .s-direct { fill: #94a3b8; }
+svg .s-small { fill: #4f46e5; }
+svg .s-large { fill: #0284c7; }
+svg .s-sidecar { fill: #e11d48; }
+svg .s-maps { fill: #818cf8; }
+svg .s-maps-large { fill: #38bdf8; }
+svg .d-node { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.8; }
+svg .d-pod { fill: #f8fafc; stroke: #0f172a; stroke-width: 2; }
+svg .d-kernel { fill: #eef2ff; stroke: #c7d2fe; stroke-width: 1.8; }
+svg .d-step { fill: #ffffff; stroke: #4f46e5; stroke-width: 1.8; }
+svg .d-step-green { fill: #ffffff; stroke: #059669; stroke-width: 1.8; }
+svg .d-step-sky { fill: #ffffff; stroke: #0284c7; stroke-width: 1.8; }
+svg .d-agent { fill: #fffbeb; stroke: #fcd34d; stroke-width: 1.8; }
+svg .d-cm { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.8; }
+svg .d-line { stroke: #4f46e5; stroke-width: 2.8; fill: none; }
+svg .d-head { fill: #4f46e5; }
+svg .d-line-green { stroke: #059669; stroke-width: 2.8; fill: none; }
+svg .d-head-green { fill: #059669; }
+svg .d-hot { fill: #be123c; font-weight: 700; }
+svg .d-hot-bg { fill: #fff1f2; stroke: #fecdd3; stroke-width: 1.4; }
+svg .d-ok { fill: #047857; font-weight: 700; }
+svg .d-ok-bg { fill: #ecfdf5; stroke: #a7f3d0; stroke-width: 1.4; }
+</style><text x="0.0" y="26.0" font-size="23" text-anchor="start" class="muted">Inspection cost per request (~1 KiB prompt, microseconds; logarithmic axis)</text><rect x="0.0" y="44.0" width="18.0" height="18.0" rx="4" class="s-small"/><text x="26.0" y="62.0" font-size="22" text-anchor="start">guard, small tables</text><rect x="294.1" y="44.0" width="18.0" height="18.0" rx="4" class="s-large"/><text x="320.1" y="62.0" font-size="22" text-anchor="start">guard, large table</text><rect x="575.8" y="44.0" width="18.0" height="18.0" rx="4" class="s-sidecar"/><text x="601.8" y="62.0" font-size="22" text-anchor="start">sidecar</text><line x1="112.0" x2="1392.0" y1="414.0" y2="414.0" class="axis"/><text x="102.0" y="421.0" font-size="21" text-anchor="end" class="muted">10</text><line x1="112.0" x2="1392.0" y1="310.7" y2="310.7" class="grid"/><text x="102.0" y="317.7" font-size="21" text-anchor="end" class="muted">100</text><line x1="112.0" x2="1392.0" y1="207.3" y2="207.3" class="grid"/><text x="102.0" y="214.3" font-size="21" text-anchor="end" class="muted">1,000</text><line x1="112.0" x2="1392.0" y1="104.0" y2="104.0" class="grid"/><text x="102.0" y="111.0" font-size="21" text-anchor="end" class="muted">10,000</text><rect x="291.0" y="330.6" width="90.0" height="83.4" rx="4" class="s-small"><title>gemma4:e2b: 64 µs</title></rect><text x="336.0" y="322.6" font-size="24" text-anchor="middle" class="val">64 µs</text><rect x="385.0" y="327.6" width="90.0" height="86.4" rx="4" class="s-large"><title>gemma4:e2b: 69 µs</title></rect><text x="430.0" y="319.6" font-size="24" text-anchor="middle" class="val">69 µs</text><rect x="479.0" y="176.0" width="90.0" height="238.0" rx="4" class="s-sidecar"><title>gemma4:e2b: 2,008 µs</title></rect><text x="524.0" y="168.0" font-size="24" text-anchor="middle" class="val">2,008 µs</text><text x="432.0" y="444.0" font-size="22" text-anchor="middle">gemma4:e2b</text><rect x="931.0" y="317.5" width="90.0" height="96.5" rx="4" class="s-small"><title>smollm2:1.7b: 86 µs</title></rect><text x="976.0" y="309.5" font-size="24" text-anchor="middle" class="val">86 µs</text><rect x="1025.0" y="320.9" width="90.0" height="93.1" rx="4" class="s-large"><title>smollm2:1.7b: 80 µs</title></rect><text x="1070.0" y="312.9" font-size="24" text-anchor="middle" class="val">80 µs</text><rect x="1119.0" y="171.3" width="90.0" height="242.7" rx="4" class="s-sidecar"><title>smollm2:1.7b: 2,233 µs</title></rect><text x="1164.0" y="163.3" font-size="24" text-anchor="middle" class="val">2,233 µs</text><text x="1072.0" y="444.0" font-size="22" text-anchor="middle">smollm2:1.7b</text></svg>

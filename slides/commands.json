@@ -1,0 +1,90 @@
+{
+  "about": "The only commands the demo runner (slides/serve.py) can start. The browser sends an id from this file and nothing else. Each argv is passed to the operating system as a list: no shell reads it. Working directory: the repository root. 'env' may only set variables that serve.py allows. To add a step, add a script under demo/ and an entry here, then run python3 slides/build.py.",
+  "commands": [
+    {
+      "id": "check-agents",
+      "title": "Check that the guard's agents run",
+      "phase": "check",
+      "argv": ["kubectl", "--context", "kind-edge-dlp", "get", "pods", "-n", "dlp-system", "-o", "wide"],
+      "timeout_seconds": 30
+    },
+    {
+      "id": "check-demo-pods",
+      "title": "Check the demo pods",
+      "phase": "check",
+      "argv": ["kubectl", "--context", "kind-edge-dlp", "get", "pods", "-n", "dlp-demo"],
+      "timeout_seconds": 30
+    },
+    {
+      "id": "show-rules",
+      "title": "Show the rules the guard reads",
+      "phase": "check",
+      "argv": ["kubectl", "--context", "kind-edge-dlp", "get", "configmap", "dlp-rules", "-n", "dlp-system", "-o", "jsonpath={.data}"],
+      "timeout_seconds": 30
+    },
+    {
+      "id": "send-pii",
+      "title": "Send a prompt with five sensitive items",
+      "phase": "opening demo",
+      "argv": ["./demo/send-pii.sh"],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "ask-model",
+      "title": "Ask Gemma to repeat a card number",
+      "phase": "opening demo",
+      "argv": ["./demo/ask-model.sh"],
+      "timeout_seconds": 180
+    },
+    {
+      "id": "bench-trend",
+      "title": "Measure four paths, four sizes, one round",
+      "phase": "measurement",
+      "argv": ["./demo/bench-all.sh", "1", "demo"],
+      "timeout_seconds": 300
+    },
+    {
+      "id": "report",
+      "title": "Refresh the charts",
+      "phase": "measurement",
+      "argv": ["python3", "demo/report.py"],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "gemma",
+      "title": "Real model: Gemma, two requests per path",
+      "phase": "real models",
+      "argv": ["./demo/bench-models.sh", "2"],
+      "env": {"MATRIX": "off", "MODELS": "gemma4:e2b"},
+      "timeout_seconds": 420
+    },
+    {
+      "id": "check-rule",
+      "title": "Is the order number masked?",
+      "phase": "operations",
+      "argv": ["./demo/check-rule.sh", "card 4111 1111 1111 1111 and order ORD-12345678"],
+      "timeout_seconds": 60
+    },
+    {
+      "id": "test-restart",
+      "title": "Restart the agent under load",
+      "phase": "operations",
+      "argv": ["./demo/test-restart.sh"],
+      "timeout_seconds": 240
+    },
+    {
+      "id": "refresh-cloud-token",
+      "title": "Refresh GCP access token and reload cloud-gateway",
+      "phase": "cloud",
+      "argv": ["./demo/refresh-gemini-token.sh"],
+      "timeout_seconds": 180
+    },
+    {
+      "id": "ask-cloud",
+      "title": "Ask Gemini through the node-local gateway",
+      "phase": "cloud",
+      "argv": ["./demo/ask-cloud.sh"],
+      "timeout_seconds": 420
+    }
+  ]
+}

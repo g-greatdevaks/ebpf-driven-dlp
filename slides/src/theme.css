@@ -1,0 +1,105 @@
+/* THEME BLOCK: START — Shaping_Mindset visual system (Light + Midnight Obsidian Dark).
+   Shared across slides/index.html, slides/index.local.html, and the Google Slides backup. */
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;
+
+  /* Light theme (default — matches Google Slides 1:1) */
+  --bg: #f8fafc;
+  --header-bg: rgba(255, 255, 255, 0.94);
+  --surface: #ffffff;
+  --surface-alt: #f1f5f9;
+  --card-accent-bg: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --ink: #0f172a;
+  --ink-2: #334155;
+  --muted: #64748b;
+
+  /* Semantic accents */
+  --indigo: #4f46e5;
+  --indigo-soft: #eef2ff;
+  --indigo-border: #c7d2fe;
+  --indigo-ink: #3730a3;
+
+  --sky: #0284c7;
+  --sky-soft: #f0f9ff;
+  --sky-border: #bae6fd;
+  --sky-ink: #0c4a6e;
+
+  --emerald: #059669;
+  --emerald-soft: #ecfdf5;
+  --emerald-border: #a7f3d0;
+  --emerald-ink: #065f46;
+
+  --rose: #e11d48;
+  --rose-soft: #fff1f2;
+  --rose-border: #fecdd3;
+  --rose-ink: #be123c;
+
+  --amber: #d97706;
+  --amber-soft: #fffbeb;
+  --amber-border: #fde68a;
+  --amber-ink: #92400e;
+
+  /* Terminal */
+  --term-bg: #0f172a;
+  --term-bar: #1e293b;
+  --term-border: #334155;
+  --term-fg: #e2e8f0;
+  --term-muted: #94a3b8;
+
+  /* Charts */
+  --chart-small: #4f46e5;
+  --chart-large: #0284c7;
+  --chart-sidecar: #e11d48;
+  --chart-direct: #94a3b8;
+  --chart-grid: #e2e8f0;
+
+  --shadow-card: 0 10px 24px -8px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 18px 36px -10px rgba(15, 23, 42, 0.14);
+}
+
+html.dark {
+  color-scheme: dark;
+  --bg: #0b0f19;
+  --header-bg: rgba(15, 23, 42, 0.95);
+  --surface: rgba(17, 24, 39, 0.94);
+  --surface-alt: #0f172a;
+  --card-accent-bg: linear-gradient(135deg, rgba(30, 41, 59, 0.95) 0%, rgba(15, 23, 42, 0.95) 100%);
+  --border: #1e293b;
+  --border-strong: #334155;
+  --ink: #f8fafc;
+  --ink-2: #cbd5e1;
+  --muted: #94a3b8;
+
+  --indigo: #818cf8;
+  --indigo-soft: rgba(99, 102, 241, 0.18);
+  --indigo-border: rgba(99, 102, 241, 0.45);
+  --indigo-ink: #c7d2fe;
+
+  --sky: #38bdf8;
+  --sky-soft: rgba(14, 165, 233, 0.18);
+  --sky-border: rgba(14, 165, 233, 0.45);
+  --sky-ink: #bae6fd;
+
+  --emerald: #34d399;
+  --emerald-soft: rgba(16, 185, 129, 0.18);
+  --emerald-border: rgba(16, 185, 129, 0.45);
+  --emerald-ink: #a7f3d0;
+
+  --rose: #fb7185;
+  --rose-soft: rgba(244, 63, 94, 0.18);
+  --rose-border: rgba(244, 63, 94, 0.45);
+  --rose-ink: #fecdd3;
+
+  --amber: #fbbf24;
+  --amber-soft: rgba(245, 158, 11, 0.18);
+  --amber-border: rgba(245, 158, 11, 0.45);
+  --amber-ink: #fde68a;
+
+  --chart-grid: #1e293b;
+  --shadow-card: 0 10px 26px -6px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 20px 40px -8px rgba(0, 0, 0, 0.72);
+}
+/* THEME BLOCK: END */

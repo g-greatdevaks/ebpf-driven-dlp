@@ -1,0 +1,7 @@
+# Written by slides/serve.py while demo commands run; not part of the repository.
+runner.log
+__pycache__/
+# The event logo and the deck that embeds it stay on the presenting machine.
+# index.html, which is in git, is built without anything from assets/.
+assets/
+index.local.html
