@@ -1,0 +1,4 @@
+# Runtime image for the node agent: one static binary, nothing else.
+FROM scratch
+COPY agent/bin/dlp-agent /dlp-agent
+ENTRYPOINT ["/dlp-agent"]
