@@ -1,0 +1,98 @@
+# Headlamp, a Kubernetes web UI (kubernetes-sigs/headlamp), used here to show
+# and edit the guard's rules. Based on the project's kubernetes-headlamp.yaml,
+# with the image pinned to a release and the tracing settings left out.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: headlamp
+---
+kind: Service
+apiVersion: v1
+metadata:
+  name: headlamp
+  namespace: headlamp
+spec:
+  ports:
+    - port: 80
+      targetPort: 4466
+  selector:
+    k8s-app: headlamp
+---
+kind: Deployment
+apiVersion: apps/v1
+metadata:
+  name: headlamp
+  namespace: headlamp
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      k8s-app: headlamp
+  template:
+    metadata:
+      labels:
+        k8s-app: headlamp
+    spec:
+      containers:
+        - name: headlamp
+          image: ghcr.io/headlamp-k8s/headlamp:v0.46.0
+          imagePullPolicy: IfNotPresent
+          args:
+            - "-in-cluster"
+            - "-plugins-dir=/headlamp/plugins"
+          ports:
+            - containerPort: 4466
+              name: http
+          readinessProbe:
+            httpGet:
+              scheme: HTTP
+              path: /
+              port: 4466
+      nodeSelector:
+        'kubernetes.io/os': linux
+---
+# Who may log in to Headlamp for the demo: an account that can read the
+# cluster and change one thing, the rules ConfigMap.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: rules-editor
+  namespace: dlp-system
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: rules-editor-view
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: view          # built-in read-only role
+subjects:
+  - kind: ServiceAccount
+    name: rules-editor
+    namespace: dlp-system
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: rules-editor
+  namespace: dlp-system
+rules:
+  - apiGroups: [""]
+    resources: ["configmaps"]
+    resourceNames: ["dlp-rules"]
+    verbs: ["get", "update", "patch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: rules-editor
+  namespace: dlp-system
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: rules-editor
+subjects:
+  - kind: ServiceAccount
+    name: rules-editor
+    namespace: dlp-system

@@ -1,0 +1,186 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: dlp-system
+---
+# The agent reads its rules from the ConfigMap dlp-rules through the
+# Kubernetes API. This is all it may do there: read and watch that one object.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: dlp-agent
+  namespace: dlp-system
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: dlp-agent-rules
+  namespace: dlp-system
+rules:
+  - apiGroups: [""]
+    resources: ["configmaps"]
+    resourceNames: ["dlp-rules"]
+    verbs: ["get", "list", "watch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: dlp-agent-rules
+  namespace: dlp-system
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: dlp-agent-rules
+subjects:
+  - kind: ServiceAccount
+    name: dlp-agent
+    namespace: dlp-system
+---
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: dlp-agent
+  namespace: dlp-system
+  labels:
+    app: dlp-agent
+spec:
+  selector:
+    matchLabels:
+      app: dlp-agent
+  template:
+    metadata:
+      labels:
+        app: dlp-agent
+    spec:
+      serviceAccountName: dlp-agent
+      nodeSelector:
+        tier: edge
+      terminationGracePeriodSeconds: 5
+      containers:
+      - name: dlp-agent
+        image: edge-dlp-agent:0.13
+        imagePullPolicy: IfNotPresent
+        args: ["-mode=$(DLP_MODE)", "-redirect=$(DLP_REDIRECT)", "-tables=$(DLP_TABLES)", "-port=$(DLP_PORT)", "-cgroup=/host/cgroup", "-rules-configmap=dlp-system/dlp-rules", "-stats=$(DLP_STATS)", "-metrics=:9100", "-pin=/sys/fs/bpf/dlp-$(DLP_PORT)"]
+        env:
+        - name: DLP_MODE
+          value: mask
+        # Kernel run-time statistics for the guard program. They give the
+        # "inside the eBPF program" numbers of the benchmarks, and cost a
+        # little on every run of the program; "false" turns them off.
+        - name: DLP_STATS
+          value: "true"
+        - name: DLP_REDIRECT
+          value: "true"
+        # Table layout: small (two tables for the demo rules, about 2 MiB of
+        # kernel memory) or large (one table, about 8 MiB, fewer lookups per byte).
+        - name: DLP_TABLES
+          value: small
+        # The TCP port this agent guards. Two agents on one node need two ports.
+        - name: DLP_PORT
+          value: "8080"
+        # Ready only once the rules are loaded and the guard is attached, so
+        # that "rollout status" does not return while new connections would
+        # still go unguarded.
+        readinessProbe:
+          exec:
+            command: ["/dlp-agent", "-probe"]
+          periodSeconds: 1
+          failureThreshold: 30
+        securityContext:
+          privileged: true
+        volumeMounts:
+        - name: node-cgroup
+          mountPath: /host/cgroup
+          readOnly: true
+        # The node's BPF file system. With -pin the guard is kept there by
+        # name, so it stays attached while the agent restarts and the next
+        # agent takes it over. It must be mounted on the node; if it is not,
+        # the agent says so in its log and runs without -pin.
+        - name: node-bpffs
+          mountPath: /sys/fs/bpf
+          mountPropagation: HostToContainer
+      volumes:
+      - name: node-cgroup
+        hostPath:
+          path: /sys/fs/cgroup
+          type: Directory
+      - name: node-bpffs
+        hostPath:
+          path: /sys/fs/bpf
+          type: Directory
+---
+# A second agent, to compare the two table layouts side by side: it guards
+# port 8081 with one large table, while the agent above guards port 8080 with
+# small tables. A real deployment runs one agent per node.
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: dlp-agent-large
+  namespace: dlp-system
+  labels:
+    app: dlp-agent-large
+spec:
+  selector:
+    matchLabels:
+      app: dlp-agent-large
+  template:
+    metadata:
+      labels:
+        app: dlp-agent-large
+    spec:
+      serviceAccountName: dlp-agent
+      nodeSelector:
+        tier: edge
+      terminationGracePeriodSeconds: 5
+      containers:
+      - name: dlp-agent
+        image: edge-dlp-agent:0.13
+        imagePullPolicy: IfNotPresent
+        args: ["-mode=$(DLP_MODE)", "-redirect=$(DLP_REDIRECT)", "-tables=$(DLP_TABLES)", "-port=$(DLP_PORT)", "-cgroup=/host/cgroup", "-rules-configmap=dlp-system/dlp-rules", "-stats=$(DLP_STATS)", "-metrics=:9100", "-pin=/sys/fs/bpf/dlp-$(DLP_PORT)"]
+        env:
+        - name: DLP_MODE
+          value: mask
+        # Kernel run-time statistics for the guard program. They give the
+        # "inside the eBPF program" numbers of the benchmarks, and cost a
+        # little on every run of the program; "false" turns them off.
+        - name: DLP_STATS
+          value: "true"
+        - name: DLP_REDIRECT
+          value: "true"
+        # Table layout: small (two tables for the demo rules, about 2 MiB of
+        # kernel memory) or large (one table, about 8 MiB, fewer lookups per byte).
+        - name: DLP_TABLES
+          value: large
+        # The TCP port this agent guards. Two agents on one node need two ports.
+        - name: DLP_PORT
+          value: "8081"
+        # Ready only once the rules are loaded and the guard is attached, so
+        # that "rollout status" does not return while new connections would
+        # still go unguarded.
+        readinessProbe:
+          exec:
+            command: ["/dlp-agent", "-probe"]
+          periodSeconds: 1
+          failureThreshold: 30
+        securityContext:
+          privileged: true
+        volumeMounts:
+        - name: node-cgroup
+          mountPath: /host/cgroup
+          readOnly: true
+        # The node's BPF file system. With -pin the guard is kept there by
+        # name, so it stays attached while the agent restarts and the next
+        # agent takes it over. It must be mounted on the node; if it is not,
+        # the agent says so in its log and runs without -pin.
+        - name: node-bpffs
+          mountPath: /sys/fs/bpf
+          mountPropagation: HostToContainer
+      volumes:
+      - name: node-cgroup
+        hostPath:
+          path: /sys/fs/cgroup
+          type: Directory
+      - name: node-bpffs
+        hostPath:
+          path: /sys/fs/bpf
+          type: Directory
