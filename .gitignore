@@ -1,0 +1,37 @@
+# Editor settings
+.vscode/
+.idea/
+
+# Build outputs. 'make build' creates all of them: the agent binary, and the
+# Go bindings and compiled eBPF objects that bpf2go generates from agent/dlp.c.
+agent/bin/
+agent/*_bpfel.go
+agent/*_bpfeb.go
+agent/*_bpfel.o
+agent/*_bpfeb.o
+
+# Benchmark output. Two runs are kept, the ones the README quotes, together
+# with the report over all runs; every other run and the session logs stay local.
+results/*
+!results/report.html
+!results/20261206T110741Z-compare/
+!results/20261206T111811Z-models/
+
+# Python bytecode (demo/report.py, demo/bench/*.py)
+__pycache__/
+*.pyc
+
+# Local logs
+*.log
+
+# Local secrets: access tokens, service account keys, environment files
+.env
+.env.*
+*.token
+*-token.txt
+*credentials*.json
+*.pem
+*.key
+
+# Slides demo runner: its run log (slides/.gitignore lists it as well)
+slides/runner.log

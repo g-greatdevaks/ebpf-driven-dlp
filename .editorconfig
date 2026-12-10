@@ -1,0 +1,34 @@
+# EditorConfig: https://editorconfig.org
+
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+end_of_line = lf
+
+# Go sources and the eBPF C program use tabs (gofmt and kernel style).
+[*.{go,c}]
+indent_style = tab
+indent_size = 8
+
+[go.mod]
+indent_style = tab
+
+# Python sources of the demo and the benchmarks.
+[*.py]
+indent_size = 4
+
+# Makefile recipes must start with a tab.
+[Makefile]
+indent_style = tab
+indent_size = 4
+
+# Stored benchmark runs are machine output and are kept byte for byte.
+[results/**]
+insert_final_newline = unset
+trim_trailing_whitespace = unset
+end_of_line = unset

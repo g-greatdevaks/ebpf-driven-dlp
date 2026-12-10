@@ -1,0 +1,7 @@
+# Two images are built from this repository.
+#   - The builder image uses build/ as its context and copies nothing from it.
+#   - The agent image (build/Dockerfile.agent) uses the repository root as its
+#     context and copies exactly one file, the agent binary.
+# So everything is kept out of the context except that file.
+*
+!agent/bin/dlp-agent

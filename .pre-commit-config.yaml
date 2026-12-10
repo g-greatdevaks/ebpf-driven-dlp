@@ -1,0 +1,35 @@
+# Checks run before every commit. 'make run-pre-commit' runs them on all files.
+# Stored benchmark output (results/) is machine output and is left untouched.
+exclude: ^results/
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-yaml
+        args: [--allow-multiple-documents]
+      - id: check-json
+      - id: check-added-large-files
+        args: [--maxkb=500]
+      - id: end-of-file-fixer
+      - id: trailing-whitespace
+      - id: check-executables-have-shebangs
+      - id: detect-private-key
+        # The unit tests feed the header line of a private key to the PrivateKey rule.
+        exclude: ^agent/compile_test\.go$
+
+  # Shell scripts: report errors only, so that the tested demo scripts pass unchanged.
+  - repo: https://github.com/shellcheck-py/shellcheck-py
+    rev: v0.10.0.1
+    hooks:
+      - id: shellcheck
+        args: [--severity=error]
+
+  # Secret scanning. The baseline lists the synthetic test values that look
+  # like secrets (sample API key, sample card numbers) so that only new
+  # findings stop a commit.
+  - repo: https://github.com/Yelp/detect-secrets
+    rev: v1.5.0
+    hooks:
+      - id: detect-secrets
+        args: [--baseline, .secrets.baseline]
