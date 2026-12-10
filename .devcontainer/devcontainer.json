@@ -1,0 +1,31 @@
+{
+  "name": "eBPF-Driven DLP Lab",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    },
+    "ghcr.io/devcontainers/features/kubectl-helm-minikube:1": {
+      "version": "1.37.2",
+      "helm": "none",
+      "minikube": "none"
+    },
+    "ghcr.io/devcontainers-extra/features/kind:1": {
+      "version": "0.33.0"
+    },
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "os-provided",
+      "installTools": false
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "stateful.runme",
+        "redhat.vscode-yaml"
+      ]
+    }
+  },
+  "forwardPorts": [4466],
+  "postCreateCommand": "(sudo apt-get update && sudo apt-get install -y --no-install-recommends pre-commit) || true; make preflight || true"
+}
