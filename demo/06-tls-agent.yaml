@@ -1,0 +1,38 @@
+# A third agent, only for the kernel TLS test. It guards port 443 in kernel
+# TLS mode, in both directions (-kernel-tls-receive=true also masks what the
+# pod receives over kernel TLS), and only the sockets of ONE pod: demo/ask-cloud-tls.sh replaces
+# __CGROUP__ with the cgroup of the tls-client pod. It has its own tables and
+# counters and does not touch the two agents that guard ports 8080 and 8081.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: dlp-agent-tls
+  namespace: dlp-system
+  labels:
+    app: dlp-agent-tls
+spec:
+  serviceAccountName: dlp-agent
+  nodeSelector:
+    tier: edge
+  terminationGracePeriodSeconds: 5
+  containers:
+  - name: dlp-agent
+    image: edge-dlp-agent:0.14
+    imagePullPolicy: IfNotPresent
+    args: ["-mode=mask", "-redirect=false", "-kernel-tls", "-kernel-tls-receive=true", "-tables=small", "-port=443", "-cgroup=__CGROUP__", "-rules-configmap=dlp-system/dlp-rules", "-stats", "-metrics=:9100"]
+    readinessProbe:
+      exec:
+        command: ["/dlp-agent", "-probe"]
+      periodSeconds: 1
+      failureThreshold: 30
+    securityContext:
+      privileged: true
+    volumeMounts:
+    - name: node-cgroup
+      mountPath: /host/cgroup
+      readOnly: true
+  volumes:
+  - name: node-cgroup
+    hostPath:
+      path: /sys/fs/cgroup
+      type: Directory

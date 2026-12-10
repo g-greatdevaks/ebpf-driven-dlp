@@ -1,0 +1,95 @@
+# Benchmark target with real models: one pod with three model servers (Ollama)
+# that share the model store of the demo's "model" pod, agentgateway as a
+# sidecar, and the processor-time reporter.
+#
+#   port 9000  model server, not watched by anything
+#   port 8080  model server, watched by the guard with small tables
+#   port 8081  model server, watched by the guard with one large table
+#   port 3000  agentgateway, which forwards to port 9000 (the sidecar)
+#   port 9900  reports the processor time each process in this pod has used
+#
+# Three servers are needed because one Ollama server listens on one port, and
+# the guard decides by port. The benchmark loads a model in one server at a time.
+# The code and the agentgateway configuration come from the ConfigMap
+# bench-code, which is created from the files in demo/bench/.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: bench-llm
+  namespace: dlp-demo
+  labels:
+    app: bench-llm
+spec:
+  nodeSelector:
+    tier: edge
+  shareProcessNamespace: true
+  containers:
+  - name: ollama-plain
+    image: ollama/ollama:0.40.21
+    imagePullPolicy: IfNotPresent
+    env:
+    - name: OLLAMA_HOST
+      value: "0.0.0.0:9000"
+    - name: OLLAMA_MODELS
+      value: /models
+    - name: OLLAMA_NO_CLOUD
+      value: "1"
+    ports:
+    - containerPort: 9000
+    volumeMounts:
+    - name: models
+      mountPath: /models
+  - name: ollama-small
+    image: ollama/ollama:0.40.21
+    imagePullPolicy: IfNotPresent
+    env:
+    - name: OLLAMA_HOST
+      value: "0.0.0.0:8080"
+    - name: OLLAMA_MODELS
+      value: /models
+    - name: OLLAMA_NO_CLOUD
+      value: "1"
+    ports:
+    - containerPort: 8080
+    volumeMounts:
+    - name: models
+      mountPath: /models
+  - name: ollama-large
+    image: ollama/ollama:0.40.21
+    imagePullPolicy: IfNotPresent
+    env:
+    - name: OLLAMA_HOST
+      value: "0.0.0.0:8081"
+    - name: OLLAMA_MODELS
+      value: /models
+    - name: OLLAMA_NO_CLOUD
+      value: "1"
+    ports:
+    - containerPort: 8081
+    volumeMounts:
+    - name: models
+      mountPath: /models
+  - name: agentgateway
+    image: cr.agentgateway.dev/agentgateway:v1.8.1
+    imagePullPolicy: IfNotPresent
+    args: ["-f", "/bench/agentgateway-llm-config.yaml"]
+    ports:
+    - containerPort: 3000
+    volumeMounts:
+    - name: code
+      mountPath: /bench   # not /app: that is where the image keeps its program
+  - name: usage
+    image: python:3.12-slim
+    command: ["python3", "-u", "/app/usage_server.py"]
+    ports:
+    - containerPort: 9900
+    volumeMounts:
+    - name: code
+      mountPath: /app
+  volumes:
+  - name: models
+    persistentVolumeClaim:
+      claimName: model-store
+  - name: code
+    configMap:
+      name: bench-code

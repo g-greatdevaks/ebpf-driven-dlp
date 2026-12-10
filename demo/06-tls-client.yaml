@@ -1,0 +1,25 @@
+# The client of the kernel TLS test: a pod that calls the cloud model directly
+# over HTTPS (no gateway), using the access token from the Secret gemini-token.
+# demo/ask-cloud-tls.sh runs the test inside it.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: tls-client
+  namespace: dlp-demo
+  labels:
+    app: tls-client
+spec:
+  nodeSelector:
+    tier: edge
+  containers:
+  - name: client
+    image: python:3.12-slim
+    command: ["sleep", "infinity"]
+    volumeMounts:
+    - name: token
+      mountPath: /secrets
+      readOnly: true
+  volumes:
+  - name: token
+    secret:
+      secretName: gemini-token

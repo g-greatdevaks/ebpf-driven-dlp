@@ -1,0 +1,43 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: model-store
+  namespace: dlp-demo
+spec:
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests:
+      storage: 10Gi
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: model
+  namespace: dlp-demo
+  labels:
+    app: model
+spec:
+  nodeSelector:
+    tier: edge
+  containers:
+  - name: ollama
+    image: ollama/ollama:0.40.21
+    imagePullPolicy: IfNotPresent
+    env:
+    - name: OLLAMA_HOST
+      value: "0.0.0.0:8080"
+    - name: OLLAMA_MODELS
+      value: /models
+    - name: OLLAMA_NO_CLOUD
+      value: "1"
+    - name: OLLAMA_KEEP_ALIVE
+      value: "-1"
+    ports:
+    - containerPort: 8080
+    volumeMounts:
+    - name: models
+      mountPath: /models
+  volumes:
+  - name: models
+    persistentVolumeClaim:
+      claimName: model-store

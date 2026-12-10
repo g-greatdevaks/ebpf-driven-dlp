@@ -1,0 +1,69 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: dlp-demo
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: receiver-code
+  namespace: dlp-demo
+data:
+  receiver.py: |
+    import http.server
+    class Handler(http.server.BaseHTTPRequestHandler):
+        protocol_version = "HTTP/1.1"    # lets a client reuse its connection
+        disable_nagle_algorithm = True   # send small replies immediately
+
+        def do_POST(self):
+            length = int(self.headers.get("Content-Length", 0))
+            body = self.rfile.read(length)
+            if self.path != "/bench":        # benchmark requests are not logged
+                print("RECEIVED:", body.decode("utf-8", "replace"), flush=True)
+            self.send_response(200)
+            self.send_header("Content-Type", "text/plain")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+        def log_message(self, fmt, *args):
+            pass
+    http.server.ThreadingHTTPServer(("0.0.0.0", 8080), Handler).serve_forever()
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: receiver
+  namespace: dlp-demo
+  labels:
+    app: receiver
+spec:
+  nodeSelector:
+    tier: edge
+  containers:
+  - name: receiver
+    image: python:3.12-slim
+    command: ["python3", "-u", "/app/receiver.py"]
+    ports:
+    - containerPort: 8080
+    volumeMounts:
+    - name: code
+      mountPath: /app
+  volumes:
+  - name: code
+    configMap:
+      name: receiver-code
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: sender
+  namespace: dlp-demo
+  labels:
+    app: sender
+spec:
+  nodeSelector:
+    tier: edge
+  containers:
+  - name: sender
+    image: python:3.12-slim
+    command: ["sleep", "infinity"]

@@ -1,0 +1,37 @@
+# A stand-in for a node-local egress gateway to a cloud model (Gemini on
+# Google Cloud). Pods talk plain HTTP to its port 8080, which the guard with
+# small tables watches; the gateway forwards over HTTPS to
+# aiplatform.googleapis.com and adds the access token from the Secret
+# gemini-token. The code comes from the ConfigMap bench-code (demo/bench/).
+apiVersion: v1
+kind: Pod
+metadata:
+  name: cloud-gateway
+  namespace: dlp-demo
+  labels:
+    app: cloud-gateway
+spec:
+  nodeSelector:
+    tier: edge
+  containers:
+  - name: gateway
+    image: python:3.12-slim
+    command: ["python3", "-u", "/app/cloud_gateway.py"]
+    env:
+    - name: SHOW_BODIES   # print each request as it arrives, for the demonstration
+      value: "1"
+    ports:
+    - containerPort: 8080
+    volumeMounts:
+    - name: code
+      mountPath: /app
+    - name: token
+      mountPath: /secrets
+      readOnly: true
+  volumes:
+  - name: code
+    configMap:
+      name: bench-code
+  - name: token
+    secret:
+      secretName: gemini-token
