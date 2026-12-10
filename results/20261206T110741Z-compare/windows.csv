@@ -1,0 +1,433 @@
+run,case,path,started,ended
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side",direct,1796555264.537,1796555264.731
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side","guard, small tables",1796555264.793,1796555264.957
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side","guard, large table",1796555265.022,1796555265.18
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side",sidecar,1796555265.242,1796555265.777
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side","guard, small tables",1796555265.84,1796555266.01
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side","guard, large table",1796555266.075,1796555266.268
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side",sidecar,1796555266.33,1796555266.867
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side",direct,1796555266.927,1796555267.123
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side","guard, large table",1796555267.185,1796555267.322
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side",sidecar,1796555267.386,1796555268.086
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side",direct,1796555268.158,1796555268.496
+20261206T110741Z-compare,"prompt 256 B, reply 256 B, three sensitive items on each side","guard, small tables",1796555268.562,1796555268.833
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side",direct,1796555268.926,1796555269.285
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555269.355,1796555269.622
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side","guard, large table",1796555269.69,1796555269.974
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side",sidecar,1796555270.046,1796555271.072
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555271.154,1796555271.518
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side","guard, large table",1796555271.588,1796555271.929
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side",sidecar,1796555272.009,1796555273.145
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side",direct,1796555273.217,1796555273.656
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side","guard, large table",1796555273.727,1796555274.052
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side",sidecar,1796555274.129,1796555274.95
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side",direct,1796555275.019,1796555275.352
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555275.417,1796555275.703
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side",direct,1796555275.815,1796555276.034
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555276.104,1796555276.306
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side","guard, large table",1796555276.374,1796555276.545
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side",sidecar,1796555276.614,1796555277.171
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555277.237,1796555277.402
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side","guard, large table",1796555277.469,1796555277.638
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side",sidecar,1796555277.702,1796555278.191
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side",direct,1796555278.257,1796555278.461
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side","guard, large table",1796555278.531,1796555278.738
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side",sidecar,1796555278.806,1796555279.366
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side",direct,1796555279.433,1796555279.645
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555279.719,1796555279.914
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side",direct,1796555280.127,1796555280.18
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555280.247,1796555280.31
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side","guard, large table",1796555280.376,1796555280.445
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side",sidecar,1796555280.51,1796555280.64
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555280.71,1796555280.773
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side","guard, large table",1796555280.84,1796555280.896
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side",sidecar,1796555280.962,1796555281.11
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side",direct,1796555281.179,1796555281.224
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side","guard, large table",1796555281.293,1796555281.351
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side",sidecar,1796555281.416,1796555281.536
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side",direct,1796555281.605,1796555281.649
+20261206T110741Z-compare,"prompt 128 KiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555281.715,1796555281.774
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side",direct,1796555282.716,1796555282.891
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555282.957,1796555283.455
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side","guard, large table",1796555283.524,1796555283.946
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side",sidecar,1796555284.013,1796555284.466
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555284.532,1796555285.0
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side","guard, large table",1796555285.07,1796555285.48
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side",sidecar,1796555285.544,1796555286.006
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side",direct,1796555286.074,1796555286.332
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side","guard, large table",1796555286.398,1796555286.822
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side",sidecar,1796555286.888,1796555287.333
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side",direct,1796555287.401,1796555287.612
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555287.683,1796555288.142
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side",direct,1796555291.966,1796555292.964
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555293.034,1796555295.05
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side","guard, large table",1796555295.117,1796555296.934
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side",sidecar,1796555297.024,1796555298.92
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555298.989,1796555300.961
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side","guard, large table",1796555301.031,1796555302.824
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side",sidecar,1796555302.893,1796555304.922
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side",direct,1796555304.984,1796555305.842
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side","guard, large table",1796555305.914,1796555307.67
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side",sidecar,1796555307.734,1796555309.62
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side",direct,1796555309.688,1796555310.401
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, three sensitive items on each side","guard, small tables",1796555310.467,1796555312.487
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side",direct,1796555312.573,1796555312.837
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side","guard, small tables",1796555312.904,1796555313.142
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side","guard, large table",1796555313.206,1796555313.441
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side",sidecar,1796555313.508,1796555314.252
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side","guard, small tables",1796555314.317,1796555314.54
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side","guard, large table",1796555314.606,1796555314.827
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side",sidecar,1796555314.896,1796555315.629
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side",direct,1796555315.692,1796555315.948
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side","guard, large table",1796555316.026,1796555316.262
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side",sidecar,1796555316.328,1796555317.08
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side",direct,1796555317.146,1796555317.396
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, three sensitive items on each side","guard, small tables",1796555317.462,1796555317.701
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side",direct,1796555317.798,1796555318.018
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side","guard, small tables",1796555318.09,1796555318.271
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side","guard, large table",1796555318.335,1796555318.509
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side",sidecar,1796555318.578,1796555319.096
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side","guard, small tables",1796555319.163,1796555319.331
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side","guard, large table",1796555319.398,1796555319.56
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side",sidecar,1796555319.625,1796555320.154
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side",direct,1796555320.22,1796555320.405
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side","guard, large table",1796555320.471,1796555320.612
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side",sidecar,1796555320.677,1796555321.194
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side",direct,1796555321.263,1796555321.453
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, three sensitive items on each side","guard, small tables",1796555321.519,1796555321.673
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side",direct,1796555321.787,1796555321.822
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side","guard, small tables",1796555321.889,1796555321.939
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side","guard, large table",1796555322.009,1796555322.081
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side",sidecar,1796555322.144,1796555322.26
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side","guard, small tables",1796555322.328,1796555322.391
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side","guard, large table",1796555322.457,1796555322.508
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side",sidecar,1796555322.576,1796555322.694
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side",direct,1796555322.76,1796555322.79
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side","guard, large table",1796555322.858,1796555322.904
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side",sidecar,1796555322.969,1796555323.078
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side",direct,1796555323.144,1796555323.177
+20261206T110741Z-compare,"prompt 256 B, reply 128 KiB, three sensitive items on each side","guard, small tables",1796555323.242,1796555323.291
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side",direct,1796555323.596,1796555323.657
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side","guard, small tables",1796555323.722,1796555323.981
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side","guard, large table",1796555324.047,1796555324.297
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side",sidecar,1796555324.364,1796555324.623
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side","guard, small tables",1796555324.689,1796555324.934
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side","guard, large table",1796555325.0,1796555325.229
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side",sidecar,1796555325.293,1796555325.523
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side",direct,1796555325.59,1796555325.64
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side","guard, large table",1796555325.707,1796555325.943
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side",sidecar,1796555326.011,1796555326.256
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side",direct,1796555326.32,1796555326.382
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, three sensitive items on each side","guard, small tables",1796555326.446,1796555326.713
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side",direct,1796555327.948,1796555328.148
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side","guard, small tables",1796555328.215,1796555329.38
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side","guard, large table",1796555329.444,1796555330.472
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side",sidecar,1796555330.537,1796555331.345
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side","guard, small tables",1796555331.411,1796555332.573
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side","guard, large table",1796555332.638,1796555333.801
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side",sidecar,1796555333.868,1796555334.83
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side",direct,1796555334.897,1796555335.067
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side","guard, large table",1796555335.148,1796555336.371
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side",sidecar,1796555336.44,1796555337.435
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side",direct,1796555337.504,1796555337.693
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, three sensitive items on each side","guard, small tables",1796555337.767,1796555339.079
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side",direct,1796555339.297,1796555339.428
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side","guard, small tables",1796555339.519,1796555339.647
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side","guard, large table",1796555339.731,1796555339.8
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side",sidecar,1796555339.883,1796555340.309
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side","guard, small tables",1796555340.391,1796555340.497
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side","guard, large table",1796555340.572,1796555340.729
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side",sidecar,1796555340.8,1796555341.16
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side",direct,1796555341.253,1796555341.464
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side","guard, large table",1796555341.573,1796555341.824
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side",sidecar,1796555341.921,1796555342.539
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side",direct,1796555342.678,1796555343.008
+20261206T110741Z-compare,"prompt 16 KiB, reply 16 KiB, three sensitive items on each side","guard, small tables",1796555343.097,1796555343.476
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555343.635,1796555343.941
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555344.056,1796555344.446
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555344.559,1796555344.921
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555345.036,1796555347.039
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555347.149,1796555347.772
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555347.872,1796555348.679
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555348.814,1796555350.324
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555350.531,1796555351.308
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555351.469,1796555352.297
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555352.364,1796555353.177
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555353.246,1796555353.548
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555353.616,1796555353.902
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555353.991,1796555354.349
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555354.418,1796555354.711
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555354.776,1796555355.068
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555355.137,1796555355.896
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555355.961,1796555356.264
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555356.331,1796555356.638
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555356.708,1796555357.646
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555357.713,1796555358.026
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555358.094,1796555358.383
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555358.45,1796555359.37
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555359.437,1796555359.714
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555359.778,1796555360.049
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555360.148,1796555360.423
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555360.488,1796555360.746
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555360.812,1796555361.091
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555361.161,1796555361.938
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555362.01,1796555362.296
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555362.36,1796555362.61
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555362.676,1796555363.491
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555363.56,1796555363.849
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555363.914,1796555364.198
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555364.264,1796555365.174
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555365.241,1796555365.538
+20261206T110741Z-compare,"prompt 2 KiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555365.603,1796555365.858
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive",direct,1796555365.948,1796555366.285
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive","guard, small tables",1796555366.354,1796555366.619
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive","guard, large table",1796555366.689,1796555366.961
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive",sidecar,1796555367.036,1796555367.862
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive","guard, small tables",1796555367.927,1796555368.227
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive","guard, large table",1796555368.293,1796555368.535
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive",sidecar,1796555368.599,1796555369.367
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive",direct,1796555369.435,1796555369.772
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive","guard, large table",1796555369.839,1796555370.144
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive",sidecar,1796555370.211,1796555370.94
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive",direct,1796555371.01,1796555371.333
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 20% of the reply is sensitive","guard, small tables",1796555371.399,1796555371.626
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive",direct,1796555371.712,1796555371.99
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive","guard, small tables",1796555372.056,1796555372.322
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive","guard, large table",1796555372.387,1796555372.653
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive",sidecar,1796555372.719,1796555373.496
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive","guard, small tables",1796555373.561,1796555373.789
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive","guard, large table",1796555373.853,1796555374.11
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive",sidecar,1796555374.175,1796555374.951
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive",direct,1796555375.018,1796555375.327
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive","guard, large table",1796555375.392,1796555375.658
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive",sidecar,1796555375.725,1796555376.457
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive",direct,1796555376.524,1796555376.809
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 50% of the reply is sensitive","guard, small tables",1796555376.876,1796555377.142
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive",direct,1796555377.228,1796555377.525
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive","guard, small tables",1796555377.591,1796555377.795
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive","guard, large table",1796555377.859,1796555378.128
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive",sidecar,1796555378.194,1796555378.908
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive","guard, small tables",1796555378.978,1796555379.241
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive","guard, large table",1796555379.306,1796555379.544
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive",sidecar,1796555379.61,1796555380.37
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive",direct,1796555380.435,1796555380.694
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive","guard, large table",1796555380.757,1796555381.026
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive",sidecar,1796555381.095,1796555381.905
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive",direct,1796555381.97,1796555382.306
+20261206T110741Z-compare,"prompt 256 B, reply 2 KiB, 90% of the reply is sensitive","guard, small tables",1796555382.372,1796555382.629
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555382.727,1796555382.9
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555382.966,1796555383.166
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555383.23,1796555383.405
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555383.469,1796555383.905
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555383.971,1796555384.157
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555384.221,1796555384.395
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555384.463,1796555384.959
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555385.025,1796555385.201
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555385.267,1796555385.425
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555385.492,1796555385.989
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555386.066,1796555386.299
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555386.366,1796555386.53
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555386.624,1796555386.793
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555386.86,1796555387.105
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555387.172,1796555387.426
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555387.491,1796555388.025
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555388.096,1796555388.33
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555388.394,1796555388.62
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555388.685,1796555389.245
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555389.309,1796555389.481
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555389.544,1796555389.774
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555389.842,1796555390.408
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555390.476,1796555390.68
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555390.745,1796555390.98
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555391.084,1796555391.272
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555391.337,1796555391.57
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555391.635,1796555391.842
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555391.907,1796555392.519
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555392.585,1796555392.813
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555392.88,1796555393.135
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555393.202,1796555393.818
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555393.885,1796555394.086
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555394.15,1796555394.38
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555394.443,1796555394.967
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555395.034,1796555395.215
+20261206T110741Z-compare,"prompt 16 KiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555395.279,1796555395.497
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive",direct,1796555395.582,1796555395.756
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive","guard, small tables",1796555395.822,1796555395.997
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive","guard, large table",1796555396.063,1796555396.251
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive",sidecar,1796555396.318,1796555396.793
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive","guard, small tables",1796555396.858,1796555397.04
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive","guard, large table",1796555397.114,1796555397.317
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive",sidecar,1796555397.384,1796555397.918
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive",direct,1796555397.984,1796555398.204
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive","guard, large table",1796555398.273,1796555398.46
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive",sidecar,1796555398.529,1796555399.127
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive",direct,1796555399.195,1796555399.405
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 20% of the reply is sensitive","guard, small tables",1796555399.472,1796555399.663
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive",direct,1796555399.751,1796555399.954
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive","guard, small tables",1796555400.024,1796555400.257
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive","guard, large table",1796555400.324,1796555400.551
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive",sidecar,1796555400.619,1796555401.256
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive","guard, small tables",1796555401.32,1796555401.565
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive","guard, large table",1796555401.634,1796555401.874
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive",sidecar,1796555401.94,1796555402.582
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive",direct,1796555402.648,1796555402.839
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive","guard, large table",1796555402.907,1796555403.152
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive",sidecar,1796555403.218,1796555403.793
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive",direct,1796555403.858,1796555404.059
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 50% of the reply is sensitive","guard, small tables",1796555404.127,1796555404.4
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive",direct,1796555404.494,1796555404.675
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive","guard, small tables",1796555404.74,1796555404.964
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive","guard, large table",1796555405.036,1796555405.285
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive",sidecar,1796555405.353,1796555405.95
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive","guard, small tables",1796555406.019,1796555406.275
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive","guard, large table",1796555406.341,1796555406.58
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive",sidecar,1796555406.647,1796555407.274
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive",direct,1796555407.341,1796555407.54
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive","guard, large table",1796555407.609,1796555407.81
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive",sidecar,1796555407.877,1796555408.489
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive",direct,1796555408.558,1796555408.776
+20261206T110741Z-compare,"prompt 256 B, reply 16 KiB, 90% of the reply is sensitive","guard, small tables",1796555408.843,1796555409.101
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555410.37,1796555410.506
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555410.574,1796555411.441
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555411.508,1796555412.417
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555412.485,1796555414.666
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555414.737,1796555415.611
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555415.678,1796555416.489
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555416.554,1796555418.732
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555418.798,1796555418.935
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555419.003,1796555419.895
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555419.964,1796555422.172
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555422.237,1796555422.371
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555422.44,1796555423.318
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555425.077,1796555425.22
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555425.288,1796555426.82
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555426.883,1796555428.102
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555428.166,1796555430.396
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555430.457,1796555431.658
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555431.72,1796555432.91
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555432.973,1796555435.178
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555435.24,1796555435.327
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555435.39,1796555436.499
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555436.56,1796555438.69
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555438.752,1796555438.851
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555438.914,1796555440.047
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555441.216,1796555441.304
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555441.366,1796555442.442
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555442.503,1796555443.587
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555443.647,1796555445.692
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555445.751,1796555446.816
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555446.879,1796555447.929
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555447.99,1796555450.067
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555450.129,1796555450.231
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555450.294,1796555451.346
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555451.406,1796555453.474
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555453.535,1796555453.619
+20261206T110741Z-compare,"prompt 1 MiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555453.68,1796555454.797
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive",direct,1796555455.222,1796555455.265
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive","guard, small tables",1796555455.326,1796555455.9
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive","guard, large table",1796555455.961,1796555456.503
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive",sidecar,1796555456.562,1796555458.589
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive","guard, small tables",1796555458.65,1796555459.231
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive","guard, large table",1796555459.292,1796555459.835
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive",sidecar,1796555459.897,1796555461.927
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive",direct,1796555461.988,1796555462.037
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive","guard, large table",1796555462.099,1796555462.643
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive",sidecar,1796555462.704,1796555464.714
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive",direct,1796555464.776,1796555464.815
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 20% of the reply is sensitive","guard, small tables",1796555464.877,1796555465.458
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive",direct,1796555466.028,1796555466.069
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive","guard, small tables",1796555466.131,1796555467.185
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive","guard, large table",1796555467.248,1796555468.272
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive",sidecar,1796555468.334,1796555470.467
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive","guard, small tables",1796555470.528,1796555471.572
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive","guard, large table",1796555471.634,1796555472.697
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive",sidecar,1796555472.758,1796555474.882
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive",direct,1796555474.943,1796555474.979
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive","guard, large table",1796555475.039,1796555476.069
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive",sidecar,1796555476.129,1796555478.271
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive",direct,1796555478.334,1796555478.37
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 50% of the reply is sensitive","guard, small tables",1796555478.431,1796555479.503
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive",direct,1796555480.108,1796555480.157
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive","guard, small tables",1796555480.221,1796555481.222
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive","guard, large table",1796555481.281,1796555482.287
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive",sidecar,1796555482.348,1796555484.497
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive","guard, small tables",1796555484.56,1796555485.499
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive","guard, large table",1796555485.562,1796555486.563
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive",sidecar,1796555486.623,1796555488.66
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive",direct,1796555488.72,1796555488.751
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive","guard, large table",1796555488.811,1796555489.807
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive",sidecar,1796555489.87,1796555491.906
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive",direct,1796555491.966,1796555492.001
+20261206T110741Z-compare,"prompt 256 B, reply 1 MiB, 90% of the reply is sensitive","guard, small tables",1796555492.062,1796555493.049
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555503.018,1796555503.418
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555503.479,1796555505.56
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555505.621,1796555507.64
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555507.701,1796555514.944
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555515.01,1796555517.012
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555517.073,1796555519.16
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555519.221,1796555526.573
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555526.633,1796555527.0
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive","guard, large table",1796555527.06,1796555529.15
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive",sidecar,1796555529.212,1796555536.507
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive",direct,1796555536.568,1796555536.935
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 20% of the prompt is sensitive","guard, small tables",1796555536.997,1796555539.006
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555557.355,1796555557.732
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555557.792,1796555559.947
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555560.017,1796555562.028
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555562.089,1796555577.379
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555577.439,1796555579.474
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555579.536,1796555581.69
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555581.75,1796555597.082
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555597.143,1796555597.508
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive","guard, large table",1796555597.567,1796555599.735
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive",sidecar,1796555599.796,1796555615.06
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive",direct,1796555615.124,1796555615.518
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 50% of the prompt is sensitive","guard, small tables",1796555615.581,1796555617.623
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555637.391,1796555637.746
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555637.805,1796555639.894
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555639.954,1796555641.962
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555642.025,1796555659.668
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555659.729,1796555661.783
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555661.844,1796555663.968
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555664.032,1796555681.57
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555681.63,1796555681.993
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive","guard, large table",1796555682.054,1796555684.08
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive",sidecar,1796555684.14,1796555701.573
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive",direct,1796555701.633,1796555702.065
+20261206T110741Z-compare,"prompt 5 MiB, reply 256 B, 90% of the prompt is sensitive","guard, small tables",1796555702.127,1796555704.189
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive",direct,1796555708.688,1796555708.779
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive","guard, small tables",1796555708.839,1796555710.921
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive","guard, large table",1796555710.981,1796555713.026
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive",sidecar,1796555713.088,1796555720.306
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive","guard, small tables",1796555720.367,1796555722.393
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive","guard, large table",1796555722.453,1796555724.507
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive",sidecar,1796555724.568,1796555731.813
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive",direct,1796555731.874,1796555731.975
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive","guard, large table",1796555732.036,1796555734.059
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive",sidecar,1796555734.12,1796555741.315
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive",direct,1796555741.375,1796555741.46
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 20% of the reply is sensitive","guard, small tables",1796555741.521,1796555743.538
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive",direct,1796555752.37,1796555752.482
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive","guard, small tables",1796555752.542,1796555754.548
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive","guard, large table",1796555754.613,1796555756.842
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive",sidecar,1796555756.91,1796555772.915
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive","guard, small tables",1796555772.976,1796555775.025
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive","guard, large table",1796555775.087,1796555777.214
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive",sidecar,1796555777.275,1796555792.969
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive",direct,1796555793.03,1796555793.122
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive","guard, large table",1796555793.183,1796555795.226
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive",sidecar,1796555795.287,1796555811.098
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive",direct,1796555811.16,1796555811.271
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 50% of the reply is sensitive","guard, small tables",1796555811.331,1796555813.449
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive",direct,1796555823.044,1796555823.145
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive","guard, small tables",1796555823.205,1796555825.215
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive","guard, large table",1796555825.277,1796555827.286
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive",sidecar,1796555827.348,1796555844.934
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive","guard, small tables",1796555844.996,1796555847.009
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive","guard, large table",1796555847.069,1796555849.186
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive",sidecar,1796555849.247,1796555866.767
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive",direct,1796555866.827,1796555866.928
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive","guard, large table",1796555866.99,1796555869.138
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive",sidecar,1796555869.198,1796555886.687
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive",direct,1796555886.748,1796555886.828
+20261206T110741Z-compare,"prompt 256 B, reply 5 MiB, 90% of the reply is sensitive","guard, small tables",1796555886.89,1796555889.001
